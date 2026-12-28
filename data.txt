@@ -1,0 +1,5 @@
+Hello, my name is MY AI.
+I am an artificial intelligence project.
+I learn patterns from text.
+I can generate sentences.
+I am being trained using Python.
